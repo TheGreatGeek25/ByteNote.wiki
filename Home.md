@@ -1,4 +1,4 @@
 # Welcome to the C57note64 wiki!
 
 ### Wiki pages
-[The Note File](https://github.com/TheGreatGeek25/C57note64/wiki/The-Note-file)
+* [The Note File](https://github.com/TheGreatGeek25/C57note64/wiki/The-Note-file)

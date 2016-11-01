@@ -1,5 +1,9 @@
 # Welcome to the C57note64 wiki!
 
+## General Information
+
+The program does not save automatically. To save you either hold control and press s on your keyboard or go to the "File" section in the menu bar and click on "Save". 
+
 ### Wiki pages
 * [The Note File](https://github.com/TheGreatGeek25/C57note64/wiki/The-Note-file)
 * [Types](https://github.com/TheGreatGeek25/C57note64/wiki/Types)

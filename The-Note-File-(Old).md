@@ -1,3 +1,4 @@
+### This page is about the ".cnote" file type. Information about the ".bynt" file type is available [here](https://github.com/TheGreatGeek25/ByteNote/wiki/The-Note-file)
 The note file stores all the data for your notes and settings.
 
 When the program runs, it first checks for a file path in the arguments. If there is one, it checks to see if it is a valid path. If it is, the program opens that note file, if not the program opens a GUI for selecting a file. If there is not a file Path in the arguments, it opens the last note file opened.

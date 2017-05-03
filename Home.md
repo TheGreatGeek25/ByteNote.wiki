@@ -8,3 +8,4 @@ The program does not save automatically. To save you either hold control and pre
 * [The Note File](https://github.com/TheGreatGeek25/ByteNote/wiki/The-Note-file)
 * [Types](https://github.com/TheGreatGeek25/ByteNote/wiki/Types)
 * [Notes](https://github.com/TheGreatGeek25/ByteNote/wiki/Notes)
+* [Updating](https://github.com/TheGreatGeek25/ByteNote/wiki/Updating)

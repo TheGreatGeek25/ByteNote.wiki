@@ -4,5 +4,8 @@ When the program runs, it first checks for a file path in the arguments. If ther
 
 Before v1.1, the note file was always named "notes.cnote" and was located in the same directory as the program. For example: if the program was located at `C:\someFolder` the note file would be at `C:\someFolder\notes.cnote`.
 
+As of v2.0.0, the ".cnote" file type is obsolete. The ".bynt" file type is more efficient than the ".cnote" file type, except for very small note files.
 
-The note file is in plain text format, so you could edit it manually, though it is not recommended. 
+.cnote files are in plain text format, so you can edit them manually, though it is not recommended. 
+
+.bynt files are **NOT** in plain text format.

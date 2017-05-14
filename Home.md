@@ -2,7 +2,7 @@
 
 ## General Information
 
-The program does not save automatically. To save you either hold control and press s on your keyboard or go to the "File" section in the menu bar and click on "Save". If it is unsaved, The window's title will have the format: "\*[PATH]\*" with [PATH] being the path the the note file.
+The program does not save automatically. To save you either hold control and press s on your keyboard or go to the "File" section in the menu bar and click on "Save". If it is unsaved, The window's title will have the format: "ByteNote \*[PATH]\*" with [PATH] being the path the the note file.
 
 ### Wiki pages
 * [The Note File](https://github.com/TheGreatGeek25/ByteNote/wiki/The-Note-file)

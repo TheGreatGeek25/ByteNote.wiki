@@ -9,3 +9,4 @@ The program does not save automatically. To save you either hold control and pre
 * [Types](https://github.com/TheGreatGeek25/ByteNote/wiki/Types)
 * [Notes](https://github.com/TheGreatGeek25/ByteNote/wiki/Notes)
 * [Updating](https://github.com/TheGreatGeek25/ByteNote/wiki/Updating)
+* [Error Codes](https://github.com/TheGreatGeek25/ByteNote/wiki/Error-Codes)
